@@ -30,3 +30,10 @@ git clone https://github.com/XHxh007/VR-Music-Therapy.git
 - Universal Render Pipeline 17.0.4、XR Interaction Toolkit 3.2.1、OpenXR 1.14.3 和 Input System 1.13.0，由 Unity Package Manager 还原。
 - DryWetMIDI 用于读取 MIDI，DLL 随工程提供。[MIT 许可证](THIRD-PARTY-LICENSE-DryWetMIDI.txt)
 - `Assets/level_green_bianzhong_8(only BZ).unity` 引用了 Dynamic Bone。使用该场景前，从已授权的副本导入插件到 `Assets/DynamicBone/`，并保留插件原有的 `.meta` 文件，使 Unity 能恢复组件引用。
+
+## 许可证
+
+项目原创游戏代码采用 [MIT 许可证](LICENSE)。音乐、MIDI 谱面、模型、贴图及其他非代码素材保留各自权利。
+
+- 仓库中的 XR Interaction Toolkit Starter Assets 适用 [Unity Companion License](https://unity.com/legal/licenses/unity-companion-license)。[Unity 版权声明](THIRD-PARTY-NOTICE-Unity-XRI.md)
+- DryWetMIDI 随附自己的 [MIT 许可证](THIRD-PARTY-LICENSE-DryWetMIDI.txt)。
